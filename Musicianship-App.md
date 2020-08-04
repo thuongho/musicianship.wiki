@@ -9,3 +9,4 @@
 * Chord progression
 * Tab progression
 * Music notes progression
+* Accountable partners - added bonus in making new friends
