@@ -10,3 +10,4 @@
 * Tab progression
 * Music notes progression
 * Accountable partners - added bonus in making new friends
+* Outline of hands or mirror hands to see if ur fretting correctly
